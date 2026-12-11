@@ -1,0 +1,19 @@
+{
+  "name": "Solar Pulse",
+  "short_name": "Solar Pulse",
+  "description": "Track home solar generation, grid export/import, and net-metering logs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon_so.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
